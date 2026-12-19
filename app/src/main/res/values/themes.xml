@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      الثيم ده شغال على مستوى الأندرويد بس (شريط الحالة وخلفية النافذة والخط الافتراضي).
+      ألوان الواجهة نفسها كلها في ui/theme/Theme.kt جوه Compose.
+    -->
+    <style name="Theme.Qayyem" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/q_background</item>
+        <item name="android:statusBarColor">@color/q_background</item>
+        <item name="android:navigationBarColor">@color/q_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/q_ink</item>
+        <item name="android:textColorSecondary">@color/q_muted</item>
+        <item name="android:fontFamily">@font/cairo_regular</item>
+    </style>
+
+</resources>

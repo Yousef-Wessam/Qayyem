@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قيّم</string>
+    <string name="brand_tagline">كل مكان بيحكاية</string>
+
+    <!-- شريط التنقل السفلي -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_trending">التريند</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="nav_add_place">أضف مكان</string>
+
+    <!-- تسجيل الدخول وإنشاء الحساب -->
+    <string name="auth_welcome_login">أهلًا بيك من جديد!</string>
+    <string name="auth_welcome_signup">أهلًا بيك في قيّم</string>
+    <string name="auth_subtitle">جاهز تكتشف مكان جديد على ذوقك؟</string>
+    <string name="hint_name">الاسم</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_email_example">example@email.com</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="btn_login">تسجيل الدخول</string>
+    <string name="btn_signup">إنشاء الحساب</string>
+    <string name="remember_me">افتكرني</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="or_divider">أو</string>
+    <string name="forgot_password_demo">استعادة كلمة المرور مش متاحة في النسخة التجريبية</string>
+    <string name="demo_entry">دخول سريع للتجربة</string>
+    <string name="demo_footnote">نسخة تجريبية: بيانات الحساب غير محفوظة</string>
+    <string name="demo_user_name">مستخدم تجريبي</string>
+    <string name="auth_error_fields">اكمل كل البيانات الأول</string>
+    <string name="auth_error_email">اكتب بريد إلكتروني صحيح</string>
+    <string name="auth_error_credentials">البريد أو كلمة المرور مش صح</string>
+    <string name="auth_error_exists">في حساب مسجل بالبريد ده بالفعل</string>
+    <string name="auth_error_short_password">كلمة المرور لازم 6 حروف على الأقل</string>
+    <string name="auth_error_password_mismatch">كلمتا المرور مش متطابقتين</string>
+    <string name="no_account_yet">معندكش حساب؟</string>
+    <string name="switch_to_signup">إنشاء حساب جديد</string>
+    <string name="have_account">عندك حساب بالفعل؟</string>
+    <string name="switch_to_login">تسجيل الدخول</string>
+
+    <!-- الرئيسية -->
+    <string name="hero_hello">أهلاً بيك 👋</string>
+    <string name="hero_hello_named">أهلاً بيك %1$s 👋</string>
+    <string name="hero_title">اكتشف مكانك الجاي، وسيب بصمتك بتقييمك.</string>
+    <string name="hero_sub">مطاعم وكافيهات تستاهل التجربة بتقييمات ناس زيك.</string>
+    <string name="hero_search_hint">بتدوّر على مطعم، كافيه، أو مكان جديد؟</string>
+    <string name="hero_search_btn">ابحث</string>
+    <string name="hero_social">أكثر من 250 تجربة حقيقية من مجتمع قيّم</string>
+    <string name="cat_restaurants_title">أفضل المطاعم</string>
+    <string name="cat_restaurants_desc">أكل طعمه يستاهل السهرة</string>
+    <string name="cat_cafes_title">أفضل الكافيهات</string>
+    <string name="cat_cafes_desc">قهوة مظبوطة ولمة مع أصحابك</string>
+    <string name="section_worth_trying">أماكن تستاهل تجربها</string>
+    <string name="see_all">عرض الكل</string>
+    <string name="badge_qayyem_pick">اختيار قيّم</string>
+    <string name="places_count">%1$s مكان</string>
+    <string name="empty_places">مفيش أماكن هنا لسه، أضف أول مكان</string>
+
+    <!-- اختيار المدينة -->
+    <string name="city_sheet_title">اختار مدينتك</string>
+    <string name="city_label">المدينة</string>
+    <string name="change_city">تغيير</string>
+    <string name="city_picker_required">اختار المدينة الأول</string>
+
+    <!-- التريند -->
+    <string name="trending_title">التريند</string>
+    <string name="trending_subtitle">أعلى الأماكن تقييمًا في %1$s</string>
+    <string name="filter_all_places">كل الأماكن</string>
+    <string name="tab_restaurants">مطاعم</string>
+    <string name="tab_cafes">كافيهات</string>
+    <string name="trending_list_title">قائمة الأفضل</string>
+    <string name="empty_trending">لسه مفيش تقييمات كفاية في المدينة دي</string>
+    <string name="rating_label">التقييم</string>
+
+    <!-- البحث -->
+    <string name="search_title">مكانك الجاي هنا</string>
+    <string name="search_sub">دوّر على القعدة اللي على مزاجك</string>
+    <string name="search_hint">ابحث عن مكان…</string>
+    <string name="filter_tags">تصفية بالوسوم</string>
+    <string name="filter_clear_all">مسح الكل</string>
+    <string name="search_type">نوع المكان</string>
+    <string name="search_city">المدينة</string>
+    <string name="search_rating">التقييم</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_rating_4">+4 نجوم</string>
+    <string name="filter_rating_45">+4.5 نجوم</string>
+    <string name="search_tags_section">الفئة اللي بتسيبك</string>
+    <string name="results_found">%1$s أماكن تستاهل الاكتشاف</string>
+    <string name="empty_search">مفيش نتايج مطابقة، جرّب كلمة تانية</string>
+
+    <!-- تفاصيل المكان -->
+    <string name="details_desc">%1$s من الأماكن اللي المجتمع بيحبها في %2$s، وزواره شاركوا تجاربهم عنه.</string>
+    <string name="open_now">مفتوح دلوقتي</string>
+    <string name="feature_family">مناسب للعيلة</string>
+    <string name="feature_outdoor">قعدة خارجية</string>
+    <string name="reviews_section">تجارب الناس</string>
+    <string name="details_reviews_block">بناءً على %1$s تقييم من المجتمع</string>
+    <string name="details_share">مشاركة</string>
+    <string name="btn_maps">افتح في خرائط جوجل</string>
+    <string name="btn_add_review">أضف تقييمك</string>
+    <string name="no_reviews">لسه مفيش تقييمات، كن أول واحد يقيّم</string>
+    <string name="reviews_inline">(%1$s تقييم)</string>
+    <string name="review_sheet_title">قيّم %1$s</string>
+    <string name="your_rating">تقييمك</string>
+    <string name="review_hint">اكتب تجربتك…</string>
+    <string name="review_submit">إرسال التقييم</string>
+    <string name="review_added">تم إضافة تقييمك</string>
+    <string name="review_error_rating">اختار عدد النجوم الأول</string>
+    <string name="review_error_empty">اكتب رأيك في المكان</string>
+    <string name="review_error_login">لازم تكون مسجل دخول عشان تقيّم</string>
+
+    <!-- إضافة مكان -->
+    <string name="add_place_title">إضافة مكان جديد</string>
+    <string name="type_restaurant">مطعم</string>
+    <string name="type_cafe">كافيه</string>
+    <string name="add_place_name">اسم المكان</string>
+    <string name="add_place_city">المدينة</string>
+    <string name="add_place_address">العنوان</string>
+    <string name="add_place_maps">لينك خرائط جوجل (اختياري)</string>
+    <string name="add_place_tags">الوسوم</string>
+    <string name="add_place_cover">صورة المكان</string>
+    <string name="add_place_choose_image">اختار صورة من الجهاز</string>
+    <string name="add_place_save">حفظ المكان</string>
+    <string name="add_place_error_name">اكتب اسم المكان</string>
+    <string name="add_place_error_address">اكتب عنوان المكان</string>
+    <string name="add_place_saved">تم إضافة المكان</string>
+    <string name="address_hint">الشارع، المنطقة</string>
+    <string name="maps_hint">https://maps.google.com/…</string>
+    <string name="image_picked">تم اختيار الصورة</string>
+
+    <!-- حسابي -->
+    <string name="profile_guest">ضيف قيّم</string>
+    <string name="profile_guest_hint">مسجل كضيف · بياناتك مش محفوظة</string>
+    <string name="profile_points">نقطة في رصيدك</string>
+    <string name="profile_ratings">تقييمات شاركتها</string>
+    <string name="profile_places_added">أماكن أضفتها</string>
+    <string name="profile_badges">شاراتك وإنجازاتك</string>
+    <string name="profile_tab_reviews">تقييماتي</string>
+    <string name="profile_tab_favorites">أماكني المفضلة</string>
+    <string name="profile_empty_title">أول تجربة ليك هتكون هنا</string>
+    <string name="profile_empty_sub">جرّب مكان حلو؟ شارك رأيك مع المجتمع</string>
+    <string name="profile_add_first">أضف أول تقييم</string>
+    <string name="profile_settings">إعدادات الحساب</string>
+    <string name="profile_password_title">كلمة المرور</string>
+    <string name="hint_current_password">كلمة المرور الحالية</string>
+    <string name="hint_new_password">كلمة المرور الجديدة</string>
+    <string name="profile_save_password">تحديث كلمة المرور</string>
+    <string name="profile_logout">تسجيل الخروج</string>
+    <string name="password_updated">تم تحديث كلمة المرور</string>
+    <string name="password_error_old">كلمة المرور الحالية غلط</string>
+    <string name="password_demo_error">حساب التجربة مفيهوش كلمة مرور</string>
+    <string name="logout_confirm">تحب تخرج من الحساب؟</string>
+    <string name="logout_yes">خروج</string>
+    <string name="cancel">إلغاء</string>
+    <string name="rewards_points">120</string>
+
+    <!-- عن التطبيق والدعم -->
+    <string name="profile_about_support">عن التطبيق والدعم</string>
+    <string name="about_body">قيّم منصة مجتمعية بتساعدك تكتشف أحسن المطاعم والكافيهات في مدينتك من خلال تقييمات حقيقية من ناس زيك. هدفنا إن كل خروجة تبقى تجربة تستاهل.</string>
+    <string name="about_team">فريق العمل</string>
+    <string name="team_baha">بهاء وائل عبدالعال</string>
+    <string name="team_baha_role">قائد الفريق ومطور الواجهات</string>
+    <string name="team_yousef">يوسف وسام عبدالغني</string>
+    <string name="team_yousef_role">مطور البحث والتصفح</string>
+    <string name="team_mahmoud">محمود وليد النادي</string>
+    <string name="team_mahmoud_role">التقييمات والخرائط</string>
+    <string name="team_khaled">خالد عبدالعظيم البيومي</string>
+    <string name="team_khaled_role">المحتوى والحساب</string>
+    <string name="support_title">الدعم والتواصل</string>
+    <string name="support_body">لو عندك اقتراح أو مشكلة في التطبيق، كلمنا على واتساب وهنرد عليك في أسرع وقت.</string>
+    <string name="support_whatsapp">تواصل على واتساب</string>
+
+    <!-- الإشعارات -->
+    <string name="notifications_title">الإشعارات</string>
+    <string name="notifications_sub">كل جديد في مجتمع قيّم</string>
+    <string name="notifications_mark_all">تحديد الكل كمقروء</string>
+    <string name="notif_points_title">نقاط جديدة في رصيدك!</string>
+    <string name="notif_points_body">مكافأة الانضمام لمجتمع قيّم · 120 نقطة</string>
+    <string name="notif_reviews_title">الناس بتشارك تجارب جديدة</string>
+    <string name="notif_reviews_body">اكتشف آخر التقييمات لأماكنك المفضلة</string>
+    <string name="notif_trending_title">بيت ورد يتصدر التريند</string>
+    <string name="notif_trending_body">تقييمات المجتمع رفعت بيت ورد لقائمة أفضل المطاعم</string>
+    <string name="notif_start_title">رحلتك بدأت!</string>
+    <string name="notif_start_body">شارة أول خطوة بقت في إنجازاتك، مستنيين حكايتك الجاية</string>
+    <string name="time_today">اليوم</string>
+    <string name="time_two_days">منذ يومين</string>
+    <string name="time_yesterday">أمس</string>
+
+    <!-- المكافآت -->
+    <string name="rewards_title">كل مشاركة ليها قيمة</string>
+    <string name="rewards_sub">اكتب تقييم، وضيف مكان، واجمع نقاط على ذوقك</string>
+    <string name="rewards_balance">رصيد نقاطك</string>
+    <string name="rewards_level">النقطة · مستوىك جديد</string>
+    <string name="rewards_progress">90 نقطة للوصول لمستوى ذهبي</string>
+    <string name="rewards_how">ازاي تجمع نقاط؟</string>
+    <string name="rewards_earn_review">شارك تقييمك</string>
+    <string name="rewards_earn_review_desc">10 نقاط لكل تجربة</string>
+    <string name="rewards_earn_place">ضيف مكان جديد</string>
+    <string name="rewards_earn_place_desc">50 نقطة لكل مكان</string>
+    <string name="rewards_earn_rank">الترتيب المجتمعي</string>
+    <string name="rewards_earn_rank_desc">مستشفى · ترتيب تجريبي 24</string>
+    <string name="rewards_achievements">إنجازاتك</string>
+    <string name="rewards_badge_first">أول خطوة</string>
+    <string name="rewards_badge_first_desc">أضفت أول تقييم للمجتمع</string>
+    <string name="rewards_badge_voice">صوت المجتمع</string>
+    <string name="rewards_badge_voice_desc">شاركت رأيك مع 5 أماكن</string>
+    <string name="rewards_badge_explorer">مكتشف الأماكن</string>
+    <string name="rewards_badge_explorer_desc">أضفت أول مكان</string>
+
+    <!-- عناصر مشتركة -->
+    <string name="back">رجوع</string>
+    <string name="cd_cover">صورة المكان</string>
+    <string name="error_generic">حصلت مشكلة، جرّب تاني</string>
+</resources>

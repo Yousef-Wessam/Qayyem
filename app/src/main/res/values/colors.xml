@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      الألوان دي بيستخدمها ملف الثيم والأيقونات اللي جاية مع المشروع.
+      ألوان الشاشات نفسها كلها في ui/theme/Theme.kt جوه Compose.
+    -->
+    <color name="q_background">#F7F8FA</color>
+    <color name="q_white">#FFFFFF</color>
+    <color name="q_ink">#252525</color>
+    <color name="q_muted">#6E7277</color>
+
+    <!-- نفس الأسماء اللي الأيقونات بتستعملها -->
+    <color name="white">#FFFFFF</color>
+    <color name="orange">#F47820</color>
+    <color name="ink_soft">#6E7277</color>
+</resources>
